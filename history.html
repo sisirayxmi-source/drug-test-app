@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>ประวัติการตรวจ</title>
+</head>
+<body class="bg-gray-100 p-6">
+    <div class="max-w-4xl mx-auto bg-white p-6 rounded shadow">
+        <h2 class="text-xl font-bold mb-4">ประวัติการตรวจทั้งหมด</h2>
+        <table class="w-full text-left border-collapse">
+            <thead>
+                <tr class="bg-gray-100">
+                    <th class="p-3 border">รหัสนักศึกษา</th>
+                    <th class="p-3 border">ชื่อ-นามสกุล</th>
+                    <th class="p-3 border">ผลการตรวจ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="border-t">
+                    <td class="p-3 border">6801001</td>
+                    <td class="p-3 border">นายสมชาย รักดี</td>
+                    <td class="p-3 border text-green-600 font-bold">ปกติ</td>
+                </tr>
+                <tr class="border-t">
+                    <td class="p-3 border">6801002</td>
+                    <td class="p-3 border">นางสาวสมหญิง สดใส</td>
+                    <td class="p-3 border text-red-600 font-bold">ผิดปกติ</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+<nav class="bg-blue-800 p-4 text-white shadow-lg mb-6">
+    <div class="max-w-4xl mx-auto flex gap-6">
+        <a href="index.html" class="hover:text-blue-200 font-bold">บันทึกผล</a>
+        <a href="dashboard.html" class="hover:text-blue-200 font-bold">แดชบอร์ด</a>
+        <a href="history.html" class="hover:text-blue-200 font-bold">ประวัติการตรวจ</a>
+    </div>
+</nav>
+</html>

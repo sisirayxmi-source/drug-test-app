@@ -1,0 +1,36 @@
+<table class="w-full text-left" id="studentTable">
+    <thead>
+        <tr class="text-slate-400 text-sm uppercase">
+            <th class="pb-4">รหัสนักศึกษา</th>
+            <th class="pb-4">ชื่อ-นามสกุล</th>
+            <th class="pb-4">ผลการตรวจ</th>
+        </tr>
+    </thead>
+    <tbody id="student-list" class="divide-y">
+        </tbody>
+</table>
+
+<script>
+    // สมมติว่านี่คือข้อมูลนักศึกษา 290 คนที่คุณมี
+    const students = [
+        { id: '6801000001', name: 'นายสมชาย รักดี', status: 'ปกติ' },
+        { id: '6801000002', name: 'นางสาวสมหญิง สดใส', status: 'พบสารเสพติด' },
+        // ... เติมข้อมูลให้ครบ 290 คนในอาเรย์นี้ได้เลยครับ
+    ];
+
+    function renderTable() {
+        const list = document.getElementById('student-list');
+        list.innerHTML = students.map(s => `
+            <tr>
+                <td class="py-4">${s.id}</td>
+                <td class="py-4 font-medium">${s.name}</td>
+                <td class="py-4 ${s.status === 'ปกติ' ? 'text-green-600' : 'text-red-600 font-bold'}">
+                    ${s.status}
+                </td>
+            </tr>
+        `).join('');
+    }
+
+    // เรียกฟังก์ชันเมื่อเปิดหน้าเว็บ
+    renderTable();
+</script>
